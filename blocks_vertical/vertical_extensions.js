@@ -264,3 +264,27 @@ Blockly.ScratchBlocks.VerticalExtensions.registerAll = function() {
 };
 
 Blockly.ScratchBlocks.VerticalExtensions.registerAll();
+
+/** Build matching RGB fields while retaining each device's saved input names. */
+Blockly.ScratchBlocks.VerticalExtensions.rgbInputs = function(red, green, blue) {
+  // Keep the channel letter legible even when the colors are hard to distinguish.
+  function rgbChannel(letter, color) {
+    var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="28" height="24">' +
+        '<circle cx="5" cy="12" r="4.6" fill="' + color + '"/>' +
+        '<text x="20" y="18" font-family="Helvetica Neue,Arial,sans-serif" font-size="16" ' +
+        'text-anchor="middle" fill="white">' + letter + '</text></svg>';
+    return {
+      "type": "field_image",
+      "src": "data:image/svg+xml," + encodeURIComponent(svg),
+      "width": 28, "height": 24, "alt": letter
+    };
+  }
+  return [
+    rgbChannel('R', '#ff4245'),
+    {"type": "input_value", "name": red},
+    rgbChannel('G', '#63ff77'),
+    {"type": "input_value", "name": green},
+    rgbChannel('B', '#1256ff'),
+    {"type": "input_value", "name": blue}
+  ];
+};

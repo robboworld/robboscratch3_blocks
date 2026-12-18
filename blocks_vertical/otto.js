@@ -285,20 +285,8 @@ Blockly.Blocks['otto_led'] = {
   init: function(locale) {
     this.jsonInit({
       "message0": Blockly.Msg.OTTO_LED,
-      "args0": [
-        {
-          "type": "input_value",
-          "name": "ON_OFF_R"
-        },
-        {
-          "type": "input_value",
-          "name": "ON_OFF_G"
-        },
-        {
-          "type": "input_value",
-          "name": "ON_OFF_B"
-        }
-      ],
+      "args0": Blockly.ScratchBlocks.VerticalExtensions.rgbInputs(
+          'ON_OFF_R', 'ON_OFF_G', 'ON_OFF_B'),
       "category": Blockly.Categories.otto,
       "extensions": ["colours_otto", "shape_statement"]
     });
