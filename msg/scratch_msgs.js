@@ -475,6 +475,8 @@ Blockly.ScratchMsgs.locales["ab"] =
     "OTTO_NOTE_NUM_8": "1",
     "OTTO_ALL_PIX": "Иаарԥштәуп %1",
     "NEWCAT_SET_DIG": "Иқәыргылатәуп ацифратә пин %1 аҭыҵра %2",
+    "NEWCAT_RGB_PINS": "RGB LED %1 %2 %3 %4 %5 %6",
+    "NEWCAT_RGB_COLOR": "RGB %1 %2 %3 %4 %5 %6",
     "NEWCAT_SET_ANA": "Иқәыргылатәуп аналогтә пин %1 аҭыҵра %2",
     "NEWCAT_READ_DIG": "Иаԥхьатәуп ацифратә пин %1",
     "NEWCAT_READ_ANA": "Иаԥхьатәуп аналогтә пин %1",
@@ -5039,6 +5041,8 @@ Blockly.ScratchMsgs.locales["de"] =
 ////////////////////////////////////////////////////////////////////////////////
 
 "NEWCAT_SET_DIG":           "Setzen Sie den Ausgang des digitalen Pins %1 auf %2",
+"NEWCAT_RGB_PINS": "RGB-LED anschließen %1 %2 %3 %4 %5 %6",
+"NEWCAT_RGB_COLOR": "RGB-Farbe setzen %1 %2 %3 %4 %5 %6",
 "NEWCAT_SET_ANA":           "Legen Sie den Ausgang von Analog-Pin %1 als %2 fest",
 "NEWCAT_READ_DIG":          "Lesen Sie den digitalen Pin %1",
 "NEWCAT_READ_ANA":          "Analog-Pin %1 lesen",
@@ -6164,6 +6168,8 @@ Blockly.ScratchMsgs.locales["en"] =
 ////////////////////////////////////////////////////////////////////////////////
 
 "NEWCAT_SET_DIG":           "Set digital pin %1 output as %2",
+"NEWCAT_RGB_PINS": "Connect RGB LED %1 %2 %3 %4 %5 %6",
+"NEWCAT_RGB_COLOR": "Set RGB color %1 %2 %3 %4 %5 %6",
 "NEWCAT_SET_ANA":           "Set analog pin %1 output as %2",
 "NEWCAT_READ_DIG":           "Read digital pin %1",
 "NEWCAT_READ_ANA":           "Read analog pin %1",
@@ -6702,6 +6708,8 @@ Blockly.ScratchMsgs.locales["es"] =
     "OTTO_NOTE_NUM_8": "1",
     "OTTO_ALL_PIX": "Mostrar %1",
     "NEWCAT_SET_DIG": "Fijar pin digital %1 salida como %2",
+    "NEWCAT_RGB_PINS": "Conectar LED RGB %1 %2 %3 %4 %5 %6",
+    "NEWCAT_RGB_COLOR": "Fijar color RGB %1 %2 %3 %4 %5 %6",
     "NEWCAT_SET_ANA": "Fijar pin analógico %1 salida como %2",
     "NEWCAT_READ_DIG": "Leer pin digital %1",
     "NEWCAT_READ_ANA": "Leer pin analógico %1",
@@ -7226,6 +7234,8 @@ Blockly.ScratchMsgs.locales["es-419"] =
     "OTTO_NOTE_NUM_8": "1",
     "OTTO_ALL_PIX": "Mostrar %1",
     "NEWCAT_SET_DIG": "Fijar pin digital %1 salida como %2",
+    "NEWCAT_RGB_PINS": "Conectar LED RGB %1 %2 %3 %4 %5 %6",
+    "NEWCAT_RGB_COLOR": "Fijar color RGB %1 %2 %3 %4 %5 %6",
     "NEWCAT_SET_ANA": "Fijar pin analógico %1 salida como %2",
     "NEWCAT_READ_DIG": "Leer pin digital %1",
     "NEWCAT_READ_ANA": "Leer pin analógico %1",
@@ -16850,6 +16860,8 @@ Blockly.ScratchMsgs.locales["ja"] =
 
 
 "NEWCAT_SET_DIG":           "デジタルピン %1 のアウトプットを %2 にする",
+"NEWCAT_RGB_PINS": "RGB LED を接続する %1 %2 %3 %4 %5 %6",
+"NEWCAT_RGB_COLOR": "RGB の色を設定する %1 %2 %3 %4 %5 %6",
 "NEWCAT_SET_ANA":           "アナログピン %1 のアウトプットを %2 にする",
 "NEWCAT_READ_DIG":           "デジタルピン %1 を読み込む",
 "NEWCAT_READ_ANA":           "アナログピン %1 を読み込む",
@@ -21141,6 +21153,8 @@ Blockly.ScratchMsgs.locales["ru"] =
 ////////////////////////////////////////////////////////////////////////////////
 
 "NEWCAT_SET_DIG":           "Установить цифровой пин %1 на выход %2",
+"NEWCAT_RGB_PINS": "Подключить RGB-светодиод %1 %2 %3 %4 %5 %6",
+"NEWCAT_RGB_COLOR": "Установить цвет RGB %1 %2 %3 %4 %5 %6",
 "NEWCAT_SET_ANA":           "Установить аналог пин %1 на выход %2",
 "NEWCAT_READ_DIG":           "Считать цифровой пин %1",
 "NEWCAT_READ_ANA":           "Считать значение с %1 пина",
@@ -23133,6 +23147,8 @@ Blockly.ScratchMsgs.locales["fi"] =
 ////////////////////////////////////////////////////////////////////////////////
 
 "NEWCAT_SET_DIG":           "Set digital pin %1 output as %2",
+"NEWCAT_RGB_PINS": "Kytke RGB-ledi %1 %2 %3 %4 %5 %6",
+"NEWCAT_RGB_COLOR": "Aseta RGB-väri %1 %2 %3 %4 %5 %6",
 "NEWCAT_SET_ANA":           "Set analog pin %1 output as %2",
 "NEWCAT_READ_DIG":           "Read digital pin %1",
 "NEWCAT_READ_ANA":           "Read analog pin %1",
@@ -24799,6 +24815,8 @@ Blockly.ScratchMsgs.locales["zh-cn"] =
     ////////////////////////////////////////////////////////////////////////////////
     
     "NEWCAT_SET_DIG":           "将数字引脚 %1 设置为输出 %2",
+    "NEWCAT_RGB_PINS": "连接 RGB 灯 %1 %2 %3 %4 %5 %6",
+    "NEWCAT_RGB_COLOR": "设置 RGB 颜色 %1 %2 %3 %4 %5 %6",
     "NEWCAT_SET_ANA":           "将模拟引脚 %1 设置为输出 %2",
     "NEWCAT_READ_DIG":           "读取数字引脚 %1",
     "NEWCAT_READ_ANA":           "从 %1 引脚读取值",

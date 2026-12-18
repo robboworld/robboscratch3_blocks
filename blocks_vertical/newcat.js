@@ -197,6 +197,47 @@ Blockly.Blocks['pwm_pins'] = {
   }
 };
 
+// Keep the channel letter legible even when the colors are hard to distinguish.
+function arduinoRgbChannel(letter, color) {
+  var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24">' +
+      '<circle cx="12" cy="12" r="11" fill="' + color + '" stroke="white"/>' +
+      '<text x="12" y="17" font-family="Arial,sans-serif" font-size="14" ' +
+      'font-weight="bold" text-anchor="middle" fill="white">' + letter + '</text></svg>';
+  return {
+    "type": "field_image",
+    "src": "data:image/svg+xml," + encodeURIComponent(svg),
+    "width": 24, "height": 24, "alt": letter
+  };
+}
+
+function arduinoRgbBlock(message, suffix) {
+  return {
+    "message0": message,
+    "args0": [
+      arduinoRgbChannel('R', '#cf3038'),
+      {"type": "input_value", "name": "RED" + suffix},
+      arduinoRgbChannel('G', '#00853a'),
+      {"type": "input_value", "name": "GREEN" + suffix},
+      arduinoRgbChannel('B', '#205ecc'),
+      {"type": "input_value", "name": "BLUE" + suffix}
+    ],
+    "category": Blockly.Categories.newcat,
+    "extensions": ["colours_newcat", "shape_statement"]
+  };
+}
+
+Blockly.Blocks['newcat_rgb_pins'] = {
+  init: function() {
+    this.jsonInit(arduinoRgbBlock(Blockly.Msg.NEWCAT_RGB_PINS, '_PIN'));
+  }
+};
+
+Blockly.Blocks['newcat_rgb_color'] = {
+  init: function() {
+    this.jsonInit(arduinoRgbBlock(Blockly.Msg.NEWCAT_RGB_COLOR, ''));
+  }
+};
+
 Blockly.Blocks['newcat_set_ana'] = {
   init: function() {
     this.jsonInit({
