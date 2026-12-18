@@ -277,10 +277,22 @@ Blockly.Blocks['newcat_go_dig'] = {
     });
   }
 };
+Blockly.Blocks['newcat_go_sonic_d9'] = {
+  init: function() {
+    this.jsonInit({
+      "message0": Blockly.Msg.NEWCAT_GO_SONIC.replace('%2', 'D9'),
+      "args0": [{"type": "input_value", "name": "SOSONIC"}],
+      "category": Blockly.Categories.newcat,
+      "extensions": ["colours_newcat", "shape_statement"]
+    });
+  }
+};
+
+// Keep PIN2 and any connected reporter when opening a legacy project.
 Blockly.Blocks['newcat_go_sonic'] = {
   init: function() {
     this.jsonInit({
-      "message0": Blockly.Msg.NEWCAT_GO_SONIC,
+      "message0": Blockly.Msg.NEWCAT_GO_SONIC.replace('%2', 'D9') + '  (⚠ %2 → D9)',
       "args0": [
         {
           "type": "input_value",

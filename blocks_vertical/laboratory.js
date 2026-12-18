@@ -484,30 +484,23 @@ Blockly.Blocks['lab_digital_pins_stack2'] = {
    * @this Blockly.Block
    */
   init: function() {
-
+    // Both old and new SB3 projects use this shadow for digital and PWM outputs.
+    // The parent is only available after Blockly connects the shadow.
+    var shadow = this;
     this.jsonInit({
       "message0": "%1",
       "args0": [
         {
           "type": "field_dropdown",
           "name": "LAB_DIGITAL_PINS_STACK2",
-          "options": [
-
-            [Blockly.Msg.LAB_DIGITAL_PIN_NUM_2,                               'D2'],
-            [Blockly.Msg.LAB_DIGITAL_PIN_NUM_3,                               'D3'],
-            [Blockly.Msg.LAB_DIGITAL_PIN_NUM_4,                               'D4'],
-            [Blockly.Msg.LAB_DIGITAL_PIN_NUM_5,                               'D5'],
-            [Blockly.Msg.LAB_DIGITAL_PIN_NUM_6,                               'D6'],
-            [Blockly.Msg.LAB_DIGITAL_PIN_NUM_7,                               'D7']
-
-
-
-
-
-
-
-
-          ]
+          "options": function() {
+            var parent = shadow.getParent();
+            var pwm = parent && parent.type === 'lab_digital_pin_set_pwm_value';
+            var pins = pwm ? [3, 5, 6] : [2, 3, 4, 5, 6, 7];
+            return pins.map(function(pin) {
+              return [Blockly.Msg['LAB_DIGITAL_PIN_NUM_' + pin], 'D' + pin];
+            });
+          }
         }
       ],
 
