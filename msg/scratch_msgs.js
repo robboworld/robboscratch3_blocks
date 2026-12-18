@@ -6179,6 +6179,7 @@ Blockly.ScratchMsgs.locales["en"] =
 "NEWCAT_INIT_LCD":            "Init or clear LCD display",
 "NEWCAT_SET_HUM":             "Set humidity %1 pin, temperature %2 pin",
 "NEWCAT_SET_PULT":            "Set pin %1 for pult",
+"NEWCAT_STEPPER_UNSUPPORTED": "Stepper motor unsupported, block skipped",
 "NEWCAT_SET_SHAG":            "Set speed %1 and %2 steps",
 "NEWCAT_SHAG_INIT":           "Set pins %1 %2 %3 %4 for %5 step motor",
   ///////////////////////////////////////////////////////////////////////////////
@@ -21155,6 +21156,7 @@ Blockly.ScratchMsgs.locales["ru"] =
 "NEWCAT_INIT_LCD":            "Инициализировать или очистить дисплей",
 "NEWCAT_SET_HUM":             "Установть влажность %1 пин, тепмература %2 пин",
 "NEWCAT_SET_PULT":            "Установить пин %1 для пульта",
+"NEWCAT_STEPPER_UNSUPPORTED": "Шаговый двигатель не поддерживается, блок пропущен",
 "NEWCAT_SET_SHAG":            "Установить скорость %1 на %2 шагов",
 "NEWCAT_SHAG_INIT":           "Установить пины %1 %2 %3 %4 для %5 шагового двигателя",
 

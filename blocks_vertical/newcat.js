@@ -91,10 +91,11 @@ Blockly.Blocks['shag_type'] = {
   }
 };
 
+// Keep the original inputs and labels when opening old stepper projects.
 Blockly.Blocks['newcat_shag_init'] = {
   init: function() {
     this.jsonInit({
-      "message0": Blockly.Msg.NEWCAT_SHAG_INIT,
+      "message0": '⚠ ' + Blockly.Msg.NEWCAT_STEPPER_UNSUPPORTED + ' — ' + Blockly.Msg.NEWCAT_SHAG_INIT,
       "args0": [
         {
           "type": "input_value",
@@ -118,7 +119,10 @@ Blockly.Blocks['newcat_shag_init'] = {
         }
       ],
       "category": Blockly.Categories.newcat,
-      "extensions": ["colours_newcat", "shape_statement"]
+      "colour": "#8c8c8c",
+      "colourSecondary": "#7a7a7a",
+      "colourTertiary": "#6a6a6a",
+      "extensions": ["shape_statement"]
     });
   }
 };
@@ -127,7 +131,7 @@ Blockly.Blocks['newcat_shag_init'] = {
 Blockly.Blocks['newcat_set_shag'] = {
   init: function() {
     this.jsonInit({
-      "message0": Blockly.Msg.NEWCAT_SET_SHAG,
+      "message0": '⚠ ' + Blockly.Msg.NEWCAT_STEPPER_UNSUPPORTED + ' — ' + Blockly.Msg.NEWCAT_SET_SHAG,
       "args0": [
         {
           "type": "input_value",
@@ -139,7 +143,10 @@ Blockly.Blocks['newcat_set_shag'] = {
         }
       ],
       "category": Blockly.Categories.newcat,
-      "extensions": ["colours_newcat", "shape_statement"]
+      "colour": "#8c8c8c",
+      "colourSecondary": "#7a7a7a",
+      "colourTertiary": "#6a6a6a",
+      "extensions": ["shape_statement"]
     });
   }
 };
