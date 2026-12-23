@@ -197,28 +197,6 @@ Blockly.Blocks['pwm_pins'] = {
   }
 };
 
-function arduinoRgbBlock(message, suffix) {
-  return {
-    "message0": message,
-    "args0": Blockly.ScratchBlocks.VerticalExtensions.rgbInputs(
-        'RED' + suffix, 'GREEN' + suffix, 'BLUE' + suffix),
-    "category": Blockly.Categories.newcat,
-    "extensions": ["colours_newcat", "shape_statement"]
-  };
-}
-
-Blockly.Blocks['newcat_rgb_pins'] = {
-  init: function() {
-    this.jsonInit(arduinoRgbBlock(Blockly.Msg.NEWCAT_RGB_PINS, '_PIN'));
-  }
-};
-
-Blockly.Blocks['newcat_rgb_color'] = {
-  init: function() {
-    this.jsonInit(arduinoRgbBlock(Blockly.Msg.NEWCAT_RGB_COLOR, ''));
-  }
-};
-
 Blockly.Blocks['newcat_set_ana'] = {
   init: function() {
     this.jsonInit({
